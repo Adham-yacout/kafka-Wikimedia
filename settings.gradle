@@ -1,0 +1,4 @@
+rootProject.name = 'kafka-Wikimedia'
+include 'conduktor-platform'
+include 'Kafka-consumer-opensearch'
+
